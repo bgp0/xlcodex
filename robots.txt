@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bgp0.github.io/xlcodex/sitemap.xml
